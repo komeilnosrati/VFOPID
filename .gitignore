@@ -1,0 +1,22 @@
+# MATLAB / Simulink generated files
+slprj/
+*.slxc
+*.asv
+*.autosave
+*.mex*
+codegen/
+# built by vfopid_simulink_build (rebuilt on install)
+simulink/vfopid_lib.slx
+simulink/vfopid_demo.slx
+simulink/vfopid_demo_var.slx
+microgrid/*.slx
+paper/icfda2027/simulink/*.slx
+# outputs
+paper/icfda2027/*/out/
+paper/icfda2027/table1/table1_result.csv
+octave-workspace
+.DS_Store
+Thumbs.db
+paper/icfda2027/*/out_simulink/
+paper/icfda2027/*/data_simulink/
+paper/icfda2027/simulink/data/

@@ -1,0 +1,6 @@
+version: 8.4.0
+GL transfer function vs vfo_gl_weights, max relative difference: 1.533e-04
+Oustaloup curve from: formula of oustapp (FOMCON not on the path)
+below 1 rad/s, VFOPID vs ideal: 0.031 dB, 0.057 deg; Oustaloup vs ideal (whole range): 2.63 dB, 40.5 deg
+IAE exact: 3.786; max |y - y_exact|: VFOPID 2.69e-03, Oustaloup 3.25e-03, fine-step GL (h/5) 5.37e-04; for 40-60 s: VFOPID 7.50e-05, Oustaloup 3.25e-03
+IAE fine-step GL, VFOPID, Oustaloup: 3.785 3.781 3.908; short window VFOPID, matched Oustaloup: 16.04 16.14

@@ -1,0 +1,59 @@
+cff-version: 1.2.0
+message: "If you use VFOPID, please cite the paper below."
+title: "VFOPID: Variable Fractional-Order PID Control for MATLAB, Simulink and FOMCON"
+version: 1.0.0
+date-released: 2026-12-18
+license: MIT
+repository-code: "https://github.com/komeilnosrati/VFOPID"
+keywords:
+  - fractional-order control
+  - variable-order fractional calculus
+  - PID control
+  - FOMCON
+  - MATLAB
+  - Simulink
+authors:
+  - family-names: Nosrati
+    given-names: Komeil
+    affiliation: "Department of Computer Systems, Tallinn University of Technology"
+  - family-names: Ghorbani
+    given-names: Majid
+    affiliation: "Department of Computer Systems, Tallinn University of Technology"
+  - family-names: Tepljakov
+    given-names: Aleksei
+    affiliation: "Department of Computer Systems, Tallinn University of Technology"
+  - family-names: Belikov
+    given-names: Juri
+    affiliation: "Department of Software Science, Tallinn University of Technology"
+  - family-names: Petlenkov
+    given-names: Eduard
+    affiliation: "Department of Computer Systems, Tallinn University of Technology"
+preferred-citation:
+  type: conference-paper
+  title: "Variable Fractional-Order PID Control in the FOMCON Toolbox"
+  authors:
+    - family-names: Nosrati
+      given-names: Komeil
+    - family-names: Ghorbani
+      given-names: Majid
+    - family-names: Tepljakov
+      given-names: Aleksei
+    - family-names: Belikov
+      given-names: Juri
+    - family-names: Petlenkov
+      given-names: Eduard
+  collection-title: "IFAC Conference on Fractional Differentiation and its Applications (ICFDA 2027)"
+  year: 2027
+  notes: "Submitted"
+references:
+  - type: conference-paper
+    title: "FOMCON: Fractional-order modeling and control toolbox for MATLAB"
+    authors:
+      - family-names: Tepljakov
+        given-names: Aleksei
+      - family-names: Petlenkov
+        given-names: Eduard
+      - family-names: Belikov
+        given-names: Juri
+    collection-title: "Proc. 18th International Conference Mixed Design of Integrated Circuits and Systems (MIXDES)"
+    year: 2011
