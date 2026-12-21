@@ -296,18 +296,6 @@ If you use VFOPID, please cite (see also [CITATION.cff](CITATION.cff)):
 }
 ```
 
-and FOMCON:
-
-```bibtex
-@inproceedings{Tepljakov2011FOMCON,
-  author    = {Tepljakov, Aleksei and Petlenkov, Eduard and Belikov, Juri},
-  title     = {{FOMCON}: Fractional-order modeling and control toolbox for {MATLAB}},
-  booktitle = {Proc. 18th Int. Conf. Mixed Design of Integrated Circuits and Systems (MIXDES)},
-  pages     = {684--689},
-  year      = {2011}
-}
-```
-
 ## License and acknowledgements
 
 Released under the [MIT License](LICENSE), the same license as FOMCON. VFOPID builds on FOMCON by
