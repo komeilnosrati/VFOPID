@@ -45,15 +45,3 @@ preferred-citation:
   collection-title: "IFAC Conference on Fractional Differentiation and its Applications (ICFDA 2027)"
   year: 2027
   notes: "Submitted"
-references:
-  - type: conference-paper
-    title: "FOMCON: Fractional-order modeling and control toolbox for MATLAB"
-    authors:
-      - family-names: Tepljakov
-        given-names: Aleksei
-      - family-names: Petlenkov
-        given-names: Eduard
-      - family-names: Belikov
-        given-names: Juri
-    collection-title: "Proc. 18th International Conference Mixed Design of Integrated Circuits and Systems (MIXDES)"
-    year: 2011
